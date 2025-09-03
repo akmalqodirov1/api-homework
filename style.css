@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    transition: all 0.4s ease-in-out;
+}
+#search{
+    width: 320px;
+    height: 30px;
+    box-shadow: 0px 0px 10px 4px pink;
+}
+.formClass {
+    display: flex;
+    gap: 190px;
+    padding-left: 85px;
+    align-items: center;
+}
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding-top: 30px;
+}
+.modes-container {
+    width: 120px;
+}
+
+.flex-center {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-around;
+    border-radius: 10px;
+    border: none;
+    height: 30px;
+    transition: all 0.9s ease;
+    box-shadow: 0 0 10px 5px pink;
+}
+
+.hidden {
+    display: none;
+}
+
+.dark {
+    background-color: black;
+}
+.box {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 300px;
+    width: 300px;
+    box-shadow: 0px 0px 15px 4px pink;
+    border-radius: 10px;
+}
+
+#containerBoxes{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    height: 2000px;
+}
+
+.boxDark {
+    background-color: rgb(202, 196, 196);
+}
+.inputDark {
+    box-shadow: 0px 0px 15px 10px;
+}
